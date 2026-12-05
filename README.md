@@ -25,4 +25,8 @@ If you are a trainer or participant of the course, you may fork this repository.
 1. [Manage Microsoft 365 Copilot licenses and usage](Instructions/Labs/Manage-Microsoft-365-Copilot-licenses-and-usage.md)
 1. [Manage Microsoft 365 Copilot agents](Instructions/Labs/Manage-Microsoft-365-Copilot-agents.md)
 
+### Instructors
+
+* [Notes for instructors](Instructor/Notes-for-instructors.md)
+
 (c) 2026 Easy On - Roman Korecky EDV-Dienstleistungen
